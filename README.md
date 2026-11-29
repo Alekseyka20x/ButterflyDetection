@@ -10,7 +10,7 @@
 
 | Блокнот | Вход | Результат |
 |---|---|---|
-| [Сравнение моделей](butterfly_models.ipynb) | [Командный датасет с эталонной разметкой](https://www.kaggle.com/datasets/putis1/butterflies) | `/kaggle/working/results.zip` с лидербордом, предсказаниями, настройками и метриками по группам |
-| [Финальный инференс](butterfly_final_inference.ipynb) | [Экзаменационный dataset_test.jsonl](dataset_test.jsonl) с ID и ссылками на 400 оригинальных фото. Для подключения загрузите файл как Kaggle Dataset | `submission.jsonl` с нормализованными рамками для Контеста. Последняя ячейка выводит путь к файлу |
+| [Сравнение моделей](butterfly_models.ipynb) | [Командный датасет с эталонной разметкой](https://www.kaggle.com/datasets/putis1/butterflies) | [results.zip](results/results.zip) с лидербордом, предсказаниями, настройками и метриками по группам. В Kaggle архив сохраняется в `/kaggle/working/` |
+| [Финальный инференс](butterfly_final_inference.ipynb) | [Экзаменационный dataset_test.jsonl](dataset_test.jsonl) с ID и ссылками на 400 оригинальных фото. Для подключения загрузите файл как Kaggle Dataset | [submission.jsonl](results/submission.jsonl) с нормализованными рамками для Контеста. Последняя ячейка выводит путь к файлу |
 
 На командном наборе лучший object F1 при IoU $\geq$ 0,5 составил **0,9128**. В финальном блокноте YOLOv8x-OIV7 и Qwen3-VL-2B-Instruct находят объекты независимо. Ансамбль сопоставляет их рамки при IoU $\geq$ 0,5 и усредняет координаты каждой пары.
